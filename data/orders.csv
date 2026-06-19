@@ -1,0 +1,6 @@
+order_id,customer_id,product,quantity,price
+1001,1,Laptop,1,1200
+1002,2,Phone,2,500
+1003,3,TV,1,900
+1004,4,Tablet,3,300
+1005,5,Monitor,2,250

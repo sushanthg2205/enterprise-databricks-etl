@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,gender,country,annual_income,status
+1,John,Doe,M,USA,90000,active
+2,Sarah,Smith,F,India,25000,active
+3,Mike,Johnson,M,Canada,120000,inactive
+4,Emma,Wilson,F,India,70000,active
+5,David,Brown,M,USA,40000,blocked
